@@ -1,2 +1,5 @@
-# Voicer
-Bot for converting voice to audio file in telegram.
+# Бот, конвертирующий из голосового в аудиофайл и наоборот. 
+Один из первых моих проектов.
+
+Использует aiogram через pip и ffmpeg (который придётся устанавливать).  
+Можешь юзать уже готовый, бесплатный @VoiceToAudio_Robot или захостить свой на сервере через nohup python3 /root/Voicer/voicer.py &
